@@ -16,6 +16,7 @@
 </div>
 
 ---
+hello world
 
 Chat voice input: click the microphone, review the transcription in your draft, then send. Local recognition is free by default; optional paid DashScope ASR uses a server-side API key. See [voice input setup](docs/voice-input.md).
 
